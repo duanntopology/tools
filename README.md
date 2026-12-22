@@ -21,3 +21,7 @@ The shared index bar for the small browser tools at <https://bits-to-atoms.com/e
    the bar with the CSS variable `--b2a-nav-h` (it is unset when the script did not load).
 3. To take a file: `const item = await B2ATools.receive()` on start.
    To hand one over: `B2ATools.send('other-id', {kind: '3mf', name, data})`.
+
+## Licence
+
+MIT. See [LICENSE](LICENSE).
