@@ -16,6 +16,8 @@
       blurb: 'Unfolds a 3MF model into one sheet that you cut, crease and fold into the whole object.' },
     { id: 'kirigami-popup', name: 'Kirigami pop-up', site: '/kirigami/', page: 'https://bits-to-atoms.com/kirigami-popup-maker/', takes: ['3mf'],
       blurb: 'Turns a 3MF model into a 90° pop-up card cut from one sheet.' },
+    { id: 'cookie-cutter', name: 'Cookie cutter', site: '/photo-cookie-cutter-maker/app/', page: 'https://bits-to-atoms.com/cookie-cutter-maker-9t4x/', takes: [],
+      blurb: 'Turns a photo of a person or a pet, or a word, into a 3D-printable cookie cutter.' },
   ];
   const LOCAL = { 'kirigami-popup': '/', 'kirigami-object': '/object.html' };   /* the kirigami helper on this computer */
   const BAR = 34, KEEP_MS = 15 * 60 * 1000;
@@ -34,7 +36,7 @@
     } catch { parent = ''; }
   }
   const onSite = framed && /^https:\/\/([a-z0-9-]+\.)?bits-to-atoms\.com$/.test(parent);     /* inside a Bits to Atoms page */
-  const pages = /^\/(tools|kirigami|hatchlab)\//.test(location.pathname);                    /* the GitHub Pages layout */
+  const pages = /^\/(tools|kirigami|hatchlab|photo-cookie-cutter-maker)\//.test(location.pathname);                    /* the GitHub Pages layout */
   const helper = !pages && /^(localhost|127\.0\.0\.1)$/.test(location.hostname);
 
   /* same: the other tool opens in the same browser storage, so a file can be handed to it */

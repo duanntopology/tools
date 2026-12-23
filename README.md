@@ -13,6 +13,7 @@ The shared index bar for the small browser tools at <https://bits-to-atoms.com/e
 | hatchlab | <https://bits-to-atoms.com/hatchlab/> | <https://github.com/duanntopology/hatchlab> |
 | Kirigami object maker | <https://bits-to-atoms.com/kirigami-object-maker/> | <https://github.com/duanntopology/kirigami> |
 | Kirigami pop-up maker | <https://bits-to-atoms.com/kirigami-popup-maker/> | <https://github.com/duanntopology/kirigami> |
+| Photo cookie cutter maker | <https://bits-to-atoms.com/cookie-cutter-maker-9t4x/> | <https://github.com/duanntopology/photo-cookie-cutter-maker> |
 
 ## Adding a tool
 
